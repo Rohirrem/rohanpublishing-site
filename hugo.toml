@@ -1,0 +1,36 @@
+baseURL = "/"
+languageCode = "en-us"
+title = "Rohan Publishing"
+theme = "PaperMod"
+
+[pagination]
+pagerSize = 10
+
+[params]
+  defaultTheme = "light"
+  ShowReadingTime = false
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowCodeCopyButtons = true
+
+  [params.homeInfoParams]
+  Title = "Rohan Publishing"
+  Content = "Study Guides of the Gospels · Thoughtful, practical, reflective learning."
+
+[menu]
+  [[menu.main]]
+    name = "Catalog"
+    url = "/catalog/"
+    weight = 1
+  [[menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 2
+  [[menu.main]]
+    name = "Submissions"
+    url = "/submissions/"
+    weight = 3
+  [[menu.main]]
+    name = "Contact"
+    url = "/contact/"
+    weight = 4

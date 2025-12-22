@@ -1,0 +1,43 @@
+{{ define "main" }}
+
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+  {{ with .Params.description }}<div class="page-description">{{ . }}</div>{{ end }}
+</header>
+
+<div class="rp-books-grid">
+  {{ range .Pages.ByDate.Reverse }}
+    <article class="rp-book-card">
+      <a class="rp-book-card__coverlink" href="{{ .RelPermalink }}">
+        {{ with .Params.cover }}
+          <img class="rp-book-card__cover" src="{{ . | relURL }}" alt="Cover of {{ $.Title }}">
+        {{ else }}
+          <div class="rp-book-card__cover rp-book-card__cover--placeholder"></div>
+        {{ end }}
+      </a>
+
+      <div class="rp-book-card__meta">
+        <h2 class="rp-book-card__title">
+          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        </h2>
+
+        {{ with .Params.subtitle }}
+          <p class="rp-book-card__subtitle">{{ . }}</p>
+        {{ end }}
+
+        {{ with .Summary }}
+          <p class="rp-book-card__summary">{{ . }}</p>
+        {{ end }}
+
+        <div class="rp-book-card__actions">
+          <a class="rp-btn rp-btn--outline" href="{{ .RelPermalink }}">Details</a>
+          {{ with .Params.buy_url }}
+            <a class="rp-btn" href="{{ . }}">Buy</a>
+          {{ end }}
+        </div>
+      </div>
+    </article>
+  {{ end }}
+</div>
+
+{{ end }}

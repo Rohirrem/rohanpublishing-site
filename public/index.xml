@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Rohan Publishing</title>
+    <link>//localhost:1313/</link>
+    <description>Recent content on Rohan Publishing</description>
+    <generator>Hugo -- 0.147.7</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 22 Dec 2025 10:59:07 -0700</lastBuildDate>
+    <atom:link href="//localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>About</title>
+      <link>//localhost:1313/about/</link>
+      <pubDate>Mon, 22 Dec 2025 10:59:07 -0700</pubDate>
+      <guid>//localhost:1313/about/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Catalog</title>
+      <link>//localhost:1313/catalog/</link>
+      <pubDate>Mon, 22 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/catalog/</guid>
+      <description>&lt;h2 id=&#34;study-guides-of-the-gospels&#34;&gt;Study Guides of the Gospels&lt;/h2&gt;
+&lt;h3 id=&#34;the-gospel-of-matthew--a-socratic-study-guide&#34;&gt;The Gospel of Matthew — A Socratic Study Guide&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Formats: Paperback • eBook&lt;/li&gt;
+&lt;li&gt;Status: In production&lt;/li&gt;
+&lt;li&gt;Buy: (link coming soon)&lt;/li&gt;
+&lt;li&gt;Sample: (PDF coming soon)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;blockquote&gt;
+&lt;p&gt;More titles in the series will be added here as they release.&lt;/p&gt;&lt;/blockquote&gt;</description>
+    </item>
+    <item>
+      <title>Contact</title>
+      <link>//localhost:1313/contact/</link>
+      <pubDate>Mon, 22 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/contact/</guid>
+      <description>&lt;p&gt;Email: &lt;a href=&#34;mailto:info@rohanpublishing.com&#34;&gt;info@rohanpublishing.com&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Submissions</title>
+      <link>//localhost:1313/submissions/</link>
+      <pubDate>Mon, 22 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/submissions/</guid>
+      <description>&lt;p&gt;At this time, Rohan Publishing is &lt;strong&gt;not accepting unsolicited manuscripts&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Please check back in the future for updated guidelines.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Books</title>
+      <link>//localhost:1313/books/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/books/</guid>
+      <description>Study guides, companion volumes, and forthcoming releases from Rohan Publishing.</description>
+    </item>
+  </channel>
+</rss>

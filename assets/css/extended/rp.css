@@ -1,0 +1,280 @@
+/* =========================================================
+   Rohan Publishing — Brand-Accurate Theme Extension
+   Logo colors (authoritative):
+   - Horse fill:      #f3e1b4
+   - Double rings:    #6f2da8
+   - Text / outline:  #005f5f
+   ========================================================= */
+
+:root {
+  /* ---------- Brand ---------- */
+  --rp-teal:   #005f5f;   /* text + horse outline */
+  --rp-purple:#6f2da8;   /* double rings */
+  --rp-gold:  #f3e1b4;   /* horse head fill */
+
+  /* ---------- Neutrals ---------- */
+  --rp-bg:        #ffffff;
+  --rp-surface:   #ffffff;
+  --rp-ink:       #0e2f2f; /* deep teal-tinted black */
+  --rp-muted:     rgba(14, 47, 47, 0.68);
+  --rp-border:    rgba(0, 0, 0, 0.12);
+
+  /* ---------- Semantic ---------- */
+  --rp-primary: var(--rp-teal);
+  --rp-accent:  var(--rp-purple);
+
+  /* ---------- PaperMod tokens ---------- */
+  --theme:     var(--rp-bg);
+  --entry:     var(--rp-surface);
+  --primary:   var(--rp-ink);
+  --secondary: var(--rp-muted);
+  --tertiary:  rgba(0,0,0,.10);
+  --content:   rgba(14,47,47,.92);
+  --border:    var(--rp-border);
+
+  --link-color: var(--rp-primary);
+}
+
+/* ---------------- Dark mode ---------------- */
+.dark {
+  --rp-bg:      #0e1414;
+  --rp-surface: #121a1a;
+  --rp-ink:     rgba(255,255,255,.92);
+  --rp-muted:   rgba(255,255,255,.70);
+  --rp-border:  rgba(255,255,255,.14);
+
+  --theme:     var(--rp-bg);
+  --entry:     var(--rp-surface);
+  --primary:   var(--rp-ink);
+  --secondary: var(--rp-muted);
+  --tertiary:  rgba(255,255,255,.12);
+  --content:   rgba(255,255,255,.92);
+  --border:    var(--rp-border);
+
+  /* Slightly softened teal for dark backgrounds */
+  --link-color: #3fa7a0;
+}
+
+/* =========================================================
+   RP Homepage Components
+   ========================================================= */
+
+.rp-hero {
+  padding: 2.4rem 0 1.6rem;
+}
+
+.rp-hero__grid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.9fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.rp-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  font-size: .8rem;
+  color: var(--rp-purple);
+  margin-bottom: .35rem;
+}
+
+.rp-title {
+  margin: .25rem 0 .6rem;
+}
+
+.rp-subtitle {
+  font-size: 1.1rem;
+  color: var(--secondary);
+  margin-bottom: .75rem;
+}
+
+.rp-summary {
+  margin-bottom: 1rem;
+}
+
+/* ---------- Buttons ---------- */
+
+.rp-cta-row {
+  display: flex;
+  gap: .75rem;
+  flex-wrap: wrap;
+}
+
+.rp-btn {
+  background: var(--rp-teal);
+  color: #fff;
+  padding: .6rem 1rem;
+  border-radius: .9rem;
+  border: 1px solid transparent;
+  text-decoration: none;
+}
+
+.rp-btn:hover {
+  filter: brightness(1.05);
+}
+
+.rp-btn--outline {
+  background: transparent;
+  border-color: var(--rp-teal);
+  color: var(--rp-teal);
+}
+
+/* ---------- Book cover treatment ---------- */
+
+.rp-cover {
+  max-width: 100%;
+  border-radius: 1.1rem;
+  border: 1px solid var(--border);
+  background:
+    linear-gradient(
+      180deg,
+      rgba(243,225,180,.45),
+      rgba(243,225,180,.15)
+    );
+}
+
+/* ---------- Sections & cards ---------- */
+
+.rp-section {
+  padding: 1.5rem 0;
+}
+
+.rp-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 1rem;
+}
+
+.rp-card {
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background: var(--entry);
+  text-decoration: none;
+}
+
+.rp-card h3 {
+  margin: 0 0 .5rem;
+}
+
+.rp-card p {
+  margin: 0;
+  color: var(--secondary);
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 900px) {
+  .rp-hero__grid {
+    grid-template-columns: 1fr;
+  }
+  .rp-cards {
+    grid-template-columns: 1fr;
+  }
+}
+/* ---------- RP header brand lockup ---------- */
+.rp-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  text-decoration: none;
+}
+
+.rp-brand__logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  border: 2px solid var(--rp-purple); /* ring color */
+  background: rgba(243,225,180,.25);   /* gold hint */
+  object-fit: cover;
+}
+
+.rp-brand__text {
+  display: grid;
+  line-height: 1.05;
+}
+
+.rp-brand__name {
+  font-family: var(--rp-font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: .02em;
+  color: var(--rp-teal);
+  text-transform: uppercase;
+}
+
+.rp-brand__sub {
+  font-family: var(--rp-font-ui);
+  font-weight: 600;
+  font-size: .82rem;
+  letter-spacing: .08em;
+  color: var(--rp-purple);
+  text-transform: uppercase;
+}/* ---------- Books catalog grid ---------- */
+.rp-books-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.1rem;
+}
+
+.rp-book-card {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 1.25rem;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 1.1rem;
+  background: var(--entry);
+}
+
+.rp-book-card__cover {
+  width: 150px;
+  height: 220px;
+  border-radius: 1rem;
+  border: 1px solid var(--border);
+  background:
+    linear-gradient(180deg, rgba(243,225,180,.45), rgba(243,225,180,.15));
+  object-fit: cover;
+}
+
+.rp-book-card__cover--placeholder {
+  display: block;
+}
+
+.rp-book-card__title {
+  margin: 0 0 .35rem;
+  font-family: var(--rp-font-display);
+}
+
+.rp-book-card__title a {
+  text-decoration: none;
+  color: var(--content);
+}
+
+.rp-book-card__subtitle {
+  margin: 0 0 .6rem;
+  color: var(--secondary);
+}
+
+.rp-book-card__summary {
+  margin: 0 0 .9rem;
+  color: var(--content);
+}
+
+.rp-book-card__actions {
+  display: flex;
+  gap: .75rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 700px) {
+  .rp-book-card {
+    grid-template-columns: 1fr;
+  }
+  .rp-book-card__cover {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 3;
+  }
+}
+

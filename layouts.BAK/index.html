@@ -1,0 +1,60 @@
+{{/* layouts/index.html */}}
+{{ define "main" }}
+
+{{ $featuredSlug := site.Data.featured.slug }}
+{{ $featured := site.GetPage (printf "/books/%s" $featuredSlug) }}
+
+<section class="rp-hero">
+  {{ if $featured }}
+    <div class="rp-hero__grid">
+      <div class="rp-hero__text">
+        <p class="rp-eyebrow">Featured Study Guide</p>
+        <h1 class="rp-title">{{ $featured.Title }}</h1>
+        {{ with $featured.Params.subtitle }}<p class="rp-subtitle">{{ . }}</p>{{ end }}
+        {{ with $featured.Summary }}<p class="rp-summary">{{ . }}</p>{{ end }}
+
+        <div class="rp-cta-row">
+          <a class="rp-btn" href="{{ $featured.RelPermalink }}">View book</a>
+          {{ with $featured.Params.buy_url }}
+            <a class="rp-btn rp-btn--outline" href="{{ . }}">Buy</a>
+          {{ end }}
+        </div>
+      </div>
+
+      <div class="rp-hero__media">
+        {{ with $featured.Params.cover }}
+          <img class="rp-cover" src="{{ . | relURL }}" alt="Cover of {{ $featured.Title }}">
+        {{ end }}
+      </div>
+    </div>
+  {{ else }}
+    <h1>Rohan Publishing</h1>
+    <p>Add a featured book in <code>data/featured.toml</code>.</p>
+  {{ end }}
+</section>
+
+<section class="rp-section">
+  <h2>Excerpts</h2>
+  <div class="rp-cards">
+    {{ range first 6 (where site.RegularPages "Section" "excerpts") }}
+      <a class="rp-card" href="{{ .RelPermalink }}">
+        <h3>{{ .Title }}</h3>
+        <p>{{ .Summary }}</p>
+      </a>
+    {{ end }}
+  </div>
+</section>
+
+<section class="rp-section">
+  <h2>Articles</h2>
+  <div class="rp-cards">
+    {{ range first 6 (where site.RegularPages "Section" "articles") }}
+      <a class="rp-card" href="{{ .RelPermalink }}">
+        <h3>{{ .Title }}</h3>
+        <p>{{ .Summary }}</p>
+      </a>
+    {{ end }}
+  </div>
+</section>
+
+{{ end }}
